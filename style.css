@@ -689,35 +689,35 @@ footer {
     font-size: 20px;
   }
 
-  /* Keeps all 3 buttons cleanly aligned on one row or compact grid */
   .nav-buttons {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
     width: 100%;
-    display: flex;
-    flex-wrap: nowrap;
-    justify-content: center;
-    gap: 6px;
   }
 
   .headerButton {
-    padding: 6px 10px;
-    min-height: 34px;
-    font-size: 11.5px;
-    margin: 0;
-    flex: 1; /* Makes buttons share available width evenly */
-    white-space: normal; /* Allows "List Property (Landlords)" to fit neatly */
-    line-height: 1.15;
+    width: 100%;
+    height: 100%;
+    min-height: 38px;
+    padding: 8px 6px;
+    font-size: clamp(11px, 3.2vw, 13px);
+    white-space: normal; /* Prevents horizontal overflow on narrow 320px phones */
+    line-height: 1.2;
   }
 
-  /* Adjusts height for the taller stacked mobile header (~95px) */
+  /* Adjusts height for the taller stacked mobile header */
   .introduction {
-    min-height: calc(100vh - 96px);
+    min-height: calc(100vh - 135px);
     padding: 32px 20px 24px;
     justify-content: space-between;
     text-align: center;
   }
 
   .introduction-content h1 {
-    font-size: clamp(28px, 8vw, 42px);
+    font-size: clamp(23px, 7vw, 42px);
+    word-break: keep-all;
+    overflow-wrap: normal;
     margin-bottom: 14px;
   }
 
@@ -727,16 +727,18 @@ footer {
 
   .introduction-button {
     position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     bottom: auto;
     right: auto;
     align-self: center;
     margin-top: 24px;
-    margin-bottom: 48px; /* Lifts the button cleanly above the bottom white fade */
+    margin-bottom: 48px;
     width: 100%;
     max-width: 280px;
     padding: 14px 24px;
     font-size: 18px;
-    text-align: center;
   }
 
   /* ------------------------------------------- (2) ABOUT US PAGE ------------------------------------------- */

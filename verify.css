@@ -431,15 +431,42 @@ body::after {
   }
 
   .form-container {
-    padding: 24px 18px;
+    padding: 22px 16px;
+  }
+
+  .selected-room-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .selected-room-price {
+    align-self: flex-start;
+  }
+
+  .room-option-btn {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
   }
 
   .approval-steps {
     grid-template-columns: 1fr;
+    gap: 6px;
   }
 
   .form-row {
     flex-direction: column;
     gap: 0;
+  }
+
+  /* Prevents iOS Safari from auto-zooming when tapping inputs */
+  .form-container input[type="text"],
+  .form-container input[type="email"],
+  .form-container input[type="tel"],
+  .form-container input[type="date"],
+  .form-container select,
+  .form-container textarea {
+    font-size: 16px;
   }
 }
