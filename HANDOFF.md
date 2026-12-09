@@ -84,9 +84,9 @@ because [reason]. My website helps by [how]."]
 
 ## 5. Progress Log
 
-- [ / ] **Week 1:** Folder created, :root tokens added, proposal written
-- [ ] **Week 2:** Semantic HTML, 4-link navigation, form card, centered layout
-- [ ] **Week 3:** [To be updated]
+- [x] **Week 1:** Folder created, :root tokens added, proposal written
+- [x] **Week 2:** Semantic HTML, 4-link navigation, form card, centered layout
+- [x] **Week 3 onwards:** Refer to the github Commitment, as everything is in there
 
 ---
 
@@ -98,6 +98,8 @@ November 12 2026
 - **What is not finished yet:** Everything.
 - **Known problems or bugs:** Nothing much as of now
 - **Next steps:** Start layouting the About Page.
+
+!!! MY COMMIT HISTORY SAYS ALL MY NOTES AND PROGRESS IN REGARDS OF MAKING THE WEBSITE, PLEASE BASE IT THERE. !!!
 
 ---
 
