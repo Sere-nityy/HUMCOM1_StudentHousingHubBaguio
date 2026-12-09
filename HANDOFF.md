@@ -103,34 +103,40 @@ November 12 2026
 
 ## 7. Sources and Credits
 
-References:
-Image 1 About Us https://share.google/MmoPtiBspfExsuTuE
-Image 2 About Us https://share.google/zQvi4gtf70qiKTWSG
-Image 3 About Us https://share.google/k32FwiHWtCkYLcQXS
+## References
 
-Listing 1: Private Attic Room https://share.google/MCg2u1RHqkVQzV0zD
-Bathroom https://share.google/sAxaVitvJ79dCoVlZ
-Living Space https://www.marthastewart.com/attic-room-ideas-8605814
-Study Area https://www.marthastewart.com/attic-room-ideas-8605814
+### About Us
+-(https://share.google/MmoPtiBspfExsuTuE)
+-(https://share.google/zQvi4gtf70qiKTWSG)
+-(https://share.google/k32FwiHWtCkYLcQXS)
 
-Listing 2:   (Barkada Unit) https://housing.osu.edu/hms/roomsearch/vr360?roomtype=658
-Pics 1-4 Same Source.
+### Listing 1: Private Attic Room
+- [Main photo](https://share.google/MCg2u1RHqkVQzV0zD)
+- [Bathroom](https://share.google/sAxaVitvJ79dCoVlZ)
+- [Living Space](https://www.marthastewart.com/attic-room-ideas-8605814)
+- [Study Area](https://www.marthastewart.com/attic-room-ideas-8605814)
 
+### Listing 2: (Barkada Unit)
+- [Virtual tour](https://housing.osu.edu/hms/roomsearch/vr360?roomtype=658) (Pics 1–4: same source)
 
-Listing 3: Male Bedspace Slots Available https://share.google/YrMXmu3UNRcENsz5E
-LivingRoom https://www.facebook.com/photo?fbid=122296956350144965&set=pcb.2140119293288251
-Kitchen https://www.facebook.com/photo?fbid=122296956368144965&set=pcb.2140119293288251
-Yard https://www.facebook.com/photo/?fbid=122296956392144965&set=pcb.2140119293288251
+### Listing 3: Male Bedspace Slots Available
+- [Main photo](https://share.google/YrMXmu3UNRcENsz5E)
+- [Living Room](https://www.facebook.com/photo?fbid=122296956350144965&set=pcb.2140119293288251)
+- [Kitchen](https://www.facebook.com/photo?fbid=122296956368144965&set=pcb.2140119293288251)
+- [Yard](https://www.facebook.com/photo/?fbid=122296956392144965&set=pcb.2140119293288251)
 
-Listing 4: Solo Studio Apartment Unit https://share.google/QYxUepXJzhf0MYQvO
-Pics 1-4 https://www.agoda.com/a-cozy-homely-studio-type-unit-in-it-park-cebu/hotel/cebu-ph.html?cid=1844104&ds=iy%2BroXZT%2BxcVoZKv
+### Listing 4: Solo Studio Apartment Unit
+- [Main photo](https://share.google/QYxUepXJzhf0MYQvO)
+- [Pics 1–4](https://www.agoda.com/a-cozy-homely-studio-type-unit-in-it-park-cebu/hotel/cebu-ph.html?cid=1844104&ds=iy%2BroXZT%2BxcVoZKv)
 
-Listing 5: Twin Sharing Room for Female Students https://www.agoda.com/standard-twin-room-with-shared-bathroom-101-stay/hotel/taipei-tw.html?cid=1844104&ds=H3yW6BwKBkVyJNYT
-Pic 1-4 Same Source.
+### Listing 5: Twin Sharing Room for Female Students
+- [Listing page](https://www.agoda.com/standard-twin-room-with-shared-bathroom-101-stay/hotel/taipei-tw.html?cid=1844104&ds=H3yW6BwKBkVyJNYT) (Pics 1–4: same source)
 
-Listing 6: Cozy Private Room with Balcony https://share.google/17fazEdw4Bon2wfzm
-Bed https://www.facebook.com/photo/?fbid=1580134734118296&set=pcb.1580135097451593
-Closet https://www.facebook.com/photo/?fbid=1580134730784963&set=pcb.1580135097451593
-Kitchen https://www.propertyguru.com.sg/listing/for-rent-people-s-park-complex-24396937
+### Listing 6: Cozy Private Room with Balcony
+- [Main photo](https://share.google/17fazEdw4Bon2wfzm)
+- [Bed](https://www.facebook.com/photo/?fbid=1580134734118296&set=pcb.1580135097451593)
+- [Closet](https://www.facebook.com/photo/?fbid=1580134730784963&set=pcb.1580135097451593)
+- [Kitchen](https://www.propertyguru.com.sg/listing/for-rent-people-s-park-complex-24396937)
+
 
 - [Website, article, or tool you used: Author. (Year). Title. Link]
