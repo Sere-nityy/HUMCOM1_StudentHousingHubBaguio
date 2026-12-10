@@ -135,10 +135,10 @@ document.addEventListener("DOMContentLoaded", () => {
       ],
       registryDate: "November 6, 2026",
       photos: [
-        "assets/images/privateAtticRoom.jpg",
-        "assets/images/privateAtticRoomBathroom.jpg",
-        "assets/images/privateAtticRoomSpace.jpg",
-        "assets/images/privateAtticRoomStudy.png",
+        "../assets/images/privateAtticRoom.jpg",
+        "../assets/images/privateAtticRoomBathroom.jpg",
+        "../assets/images/privateAtticRoomSpace.jpg",
+        "../assets/images/privateAtticRoomStudy.png",
       ],
     },
     2: {
@@ -160,10 +160,10 @@ document.addEventListener("DOMContentLoaded", () => {
       ],
       registryDate: "November 6, 2026",
       photos: [
-        "assets/images/wholeQuadRoom.png",
-        "assets/images/wholeQuadRoomStudyArea.png",
-        "assets/images/wholeQuadRoomStudyAreaAngle2.png",
-        "assets/images/wholeQuadRoomBathroom.png",
+        "../assets/images/wholeQuadRoom.png",
+        "../assets/images/wholeQuadRoomStudyArea.png",
+        "../assets/images/wholeQuadRoomStudyAreaAngle2.png",
+        "../assets/images/wholeQuadRoomBathroom.png",
       ],
     },
 
@@ -186,10 +186,10 @@ document.addEventListener("DOMContentLoaded", () => {
       ],
       registryDate: "November 5, 2026",
       photos: [
-        "assets/images/maleBedspaceSlots.jpg",
-        "assets/images/maleBedspaceSlotsLivingRoom.jpg",
-        "assets/images/maleBedspaceSlotsKitchen.jpg",
-        "assets/images/maleBedspaceSlotsYard.jpg",
+        "../assets/images/maleBedspaceSlots.jpg",
+        "../assets/images/maleBedspaceSlotsLivingRoom.jpg",
+        "../assets/images/maleBedspaceSlotsKitchen.jpg",
+        "../assets/images/maleBedspaceSlotsYard.jpg",
       ],
     },
 
@@ -212,10 +212,10 @@ document.addEventListener("DOMContentLoaded", () => {
       ],
       registryDate: "November 6, 2026",
       photos: [
-        "assets/images/soloStudioApartment.jpg",
-        "assets/images/soloStudioApartmentDiningArea.webp",
-        "assets/images/soloStudioApartmentKitchen.webp",
-        "assets/images/soloStudioApartmentBed.webp",
+        "../assets/images/soloStudioApartment.jpg",
+        "../assets/images/soloStudioApartmentDiningArea.webp",
+        "../assets/images/soloStudioApartmentKitchen.webp",
+        "../assets/images/soloStudioApartmentBed.webp",
       ],
     },
 
@@ -238,10 +238,10 @@ document.addEventListener("DOMContentLoaded", () => {
       ],
       registryDate: "November 4, 2026",
       photos: [
-        "assets/images/twinSharingRoom.jpg",
-        "assets/images/twinSharingRoomAngle2.webp",
-        "assets/images/twinSharingRoomAngle3.webp",
-        "assets/images/twinSharingRoomLaundry.jpg",
+        "../assets/images/twinSharingRoom.jpg",
+        "../assets/images/twinSharingRoomAngle2.webp",
+        "../assets/images/twinSharingRoomAngle3.webp",
+        "../assets/images/twinSharingRoomLaundry.jpg",
       ],
     },
 
@@ -264,10 +264,10 @@ document.addEventListener("DOMContentLoaded", () => {
       ],
       registryDate: "November 6, 2026",
       photos: [
-        "assets/images/cozyPrivateRoomWithBalcony.jpg",
-        "assets/images/cozyPrivateRoomWithBalconyBed.jpg",
-        "assets/images/cozyPrivateRoomWithBalconyCloset.jpg",
-        "assets/images/cozyPrivateRoomWithBalconyKitchen.jpg",
+        "../assets/images/cozyPrivateRoomWithBalcony.jpg",
+        "../assets/images/cozyPrivateRoomWithBalconyBed.jpg",
+        "../assets/images/cozyPrivateRoomWithBalconyCloset.jpg",
+        "../assets/images/cozyPrivateRoomWithBalconyKitchen.jpg",
       ],
     },
   };
@@ -289,7 +289,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   function loadRoomGallery(photoList, fallbackCardImg) {
-    const safeFallback = fallbackCardImg || "assets/images/BackgroundIntro.jpg";
+    const safeFallback = fallbackCardImg || "../assets/images/BackgroundIntro.jpg";
     currentPhotos = photoList.map((src, i) =>
       i === 0 && fallbackCardImg ? fallbackCardImg : src,
     );

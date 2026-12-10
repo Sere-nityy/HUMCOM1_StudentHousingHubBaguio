@@ -239,7 +239,7 @@ body.page-home::after {
       var(--color-background) 100%
     ),
     linear-gradient(rgba(15, 42, 29, 0.55), rgba(15, 42, 29, 0.45)),
-    url("assets/images/BackgroundIntro.jpg");
+    url("../assets/images/BackgroundIntro.jpg");
   background-size: cover;
   background-position: center;
   padding: 64px 72px;
