@@ -702,8 +702,6 @@ footer {
 }
 
 /* #endregion */
-/* #region ==================== MOBILE ADJUSTMENTS for MAIN PAGE ==================== */
-/* #endregion */
 /* #region ======================================= rooms.css ======================================= */
 /* ===== SEARCH HERO ===== */
 .search-hero {
@@ -1430,8 +1428,6 @@ footer {
 }
 
 /* #endregion */
-/* ===== MOBILE ADJUSTMENTS for rooms.css ===== */
-/* #endregion */
 /* #region ======================================= register-property.css ======================================= */
 
 /* ===== PAGE LAYOUT & UTILITIES ===== */
@@ -1576,7 +1572,7 @@ footer {
   padding: 11px 13px;
   border: 1.5px solid var(--color-border);
   border-radius: 8px;
-  font-size: 14px;
+  font-size: 16px;
   font-family: inherit;
   outline: none;
   background-color: var(--color-background);
@@ -1845,9 +1841,6 @@ footer {
   line-height: 1.55;
   margin-bottom: 14px;
 }
-
-/* ===== MOBILE ADJUSTMENTS for register-property.css ===== */
-
 /* #endregion */
 /* #region ===================== support.css ===================== */
 
@@ -2492,8 +2485,6 @@ footer {
   line-height: 1.55;
 }
 
-/* ===== MOBILE ADJUSTMENTS for support.css ===== */
-
 /* #endregion */
 /* #region ===================== verify.css ===================== */
 
@@ -2817,8 +2808,6 @@ footer {
   margin-top: 5px;
   display: block;
 }
-
-/* ===== MOBILE ADJUSTMENTS for verify.css===== */
 
 /* #endregion */
 /* #region ==================== RESPONSIVE (@media) ==================== */
