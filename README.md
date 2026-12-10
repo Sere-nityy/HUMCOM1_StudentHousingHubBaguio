@@ -14,20 +14,20 @@ Student housing directory and viewing guide for college students near SLU, UC, U
 | File | Purpose |
 | --- | --- |
 | `index.html` | Landing screen, project goal, how the directory works, and campus overview |
-| `rooms.html` | Filterable room catalog with detail modal and photo gallery |
-| `verify.html` | Viewing and listing-check request form with room picker |
-| `register-property.html` | Landlord listing submission form with amenities, house rules, and uploads |
-| `register-property-submitted.html` | Post-submission summary and review steps for landlords |
-| `support.html` | Searchable FAQ, viewing safety checklist, issue report form, and error guide |
+| `pages/rooms.html` | Filterable room catalog with detail modal and photo gallery |
+| `pages/verify.html` | Viewing and listing-check request form with room picker |
+| `pages/register-property.html` | Landlord listing submission form with amenities, house rules, and uploads |
+| `pages/register-property-submitted.html` | Post-submission summary and review steps for landlords |
+| `pages/support.html` | Searchable FAQ, viewing safety checklist, issue report form, and error guide |
 
 ## Project Structure
 
-- `style.css` — single shared stylesheet with responsive breakpoints (`768px`, `640px`, `480px`)
-- `rooms.js` — room filtering, detail modal, and gallery zoom controls
-- `verify.js` — room picker and viewing request interactions
-- `register-property.js` — landlord form checks and photo preview handling
-- `register-property-submitted.js` — submission summary display
-- `support.js` — FAQ tabs, search filtering, and error preview modal
+- `css/style.css` — single shared stylesheet with responsive breakpoints (`768px`, `640px`, `480px`)
+- `javascript/rooms.js` — room filtering, detail modal, and gallery zoom controls
+- `javascript/verify.js` — room picker and viewing request interactions
+- `javascript/register-property.js` — landlord form checks and photo preview handling
+- `javascript/register-property-submitted.js` — submission summary display
+- `javascript/support.js` — FAQ tabs, search filtering, and error preview modal
 - `docs/DESIGN_NOTES.md` — target audience, persuasive design, POUR accessibility findings, trade-offs, ethics, and credits
 
 ## Notes & Limitations
