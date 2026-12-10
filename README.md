@@ -32,6 +32,6 @@ Student housing directory and viewing guide for college students near SLU, UC, U
 
 ## Notes & Limitations
 
-- AI has helped on accomplishing this project, as I disclose my AI use where the ideas, assets, page layout and color-scheme are solely from me.
+- AI has helped on accomplishing this project, as I disclose my AI use where the ideas, assets, page layout and color-scheme are solely from me. Everything is built from my own concept, layout, color palette, and asset choices, with AI assistance for drafting, refactoring, pointing out errors,  and debugging code and docs.
 - Listings, availability timestamps, and submission flows run client-side as a front-end prototype with no live database or official city-hall verification.
 - Image, icon, and reference credits belong in `docs/DESIGN_NOTES.md`.
