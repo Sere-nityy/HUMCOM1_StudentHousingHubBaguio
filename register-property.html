@@ -35,26 +35,26 @@
           <h2>List Your Student Housing</h2>
           <p class="subtitle">
             Register your boarding house, apartment, or bedspace unit. All
-            applications undergo official municipal license verification before
+            applications undergo manual admin review of uploaded documents before
             going live on the directory.
           </p>
         </div>
 
         <!-- 3-STEP LANDLORD VERIFICATION FLOW -->
-        <div class="approval-steps" aria-label="Listing Verification Process">
-          <div class="approval-step active-step">
+        <ol class="approval-steps" aria-label="Listing Verification Process" list-style: none;>
+          <li class="approval-step active-step">
             <span>Step 1 (Now)</span>
             Submit Property Details
-          </div>
-          <div class="approval-step">
+          </li>
+          <li class="approval-step">
             <span>Step 2</span>
             Admin &amp; Site Inspection
-          </div>
-          <div class="approval-step">
+          </li>
+          <li class="approval-step">
             <span>Step 3</span>
             Go Live on Directory
-          </div>
-        </div>
+          </li>
+        </ol>
 
         <form id="propertyForm">
           <!-- SECTION 1: PUBLIC CATALOG INFORMATION -->
@@ -121,6 +121,7 @@
             <div class="form-group">
               <label for="rateType">Rate Basis</label>
               <select id="rateType" name="Rate Type" required>
+                <option value="">Select rate basis...</option>
                 <option value="month">Per Month (Whole Room / Solo)</option>
                 <option value="head">Per Head (Bedspace / Shared)</option>
                 <option value="fixed">Per Month Fixed (Barkada Unit)</option>
@@ -160,6 +161,7 @@
                 name="Occupancy Restriction"
                 required
               >
+                <option value="">Select occupancy...</option>
                 <option value="solo">🚫 Single Tenant Only (Solo Room)</option>
                 <option value="twin">👥 Max 2 Tenants (Twin Share)</option>
                 <option value="group">
@@ -174,6 +176,7 @@
             <div class="form-group">
               <label for="tenantGender">Tenant Gender Preference</label>
               <select id="tenantGender" name="Tenant Gender" required>
+                <option value="">Select gender preference...</option>
                 <option value="coed">Co-ed / Any Gender</option>
                 <option value="female">Female Students Only</option>
                 <option value="male">Male Students Only</option>
@@ -184,6 +187,7 @@
           <div class="form-group">
             <label for="curfewPolicy">Curfew Policy</label>
             <select id="curfewPolicy" name="Curfew Policy" required>
+              <option value="">Select curfew policy...</option>
               <option value="none">🔓 No Curfew Rules</option>
               <option value="10pm">🔒 10:00 PM Gate Lockout</option>
               <option value="9pm">🔒 Strict 9:00 PM Gate Lockout</option>
